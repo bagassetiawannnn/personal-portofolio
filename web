@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bagas Setiawan | Portfolio</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f8fafc;
+color:#1e293b;
+}
+
+header{
+background:#0f172a;
+color:white;
+padding:40px;
+text-align:center;
+}
+
+nav{
+background:#1e293b;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+max-width:900px;
+margin:auto;
+padding:60px 20px;
+}
+
+h2{
+color:#0f172a;
+margin-bottom:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+button{
+background:#3b82f6;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Bagas Setiawan</h1>
+
+<p>Economics Student | Development Economics Enthusiast</p>
+
+<p>
+Mahasiswa ekonomi yang tertarik pada pembangunan wilayah,
+ekonomi lokal, serta pemberdayaan UMKM.
+</p>
+
+</header>
+
+<nav>
+
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#research">Research</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+<p>
+Saya merupakan mahasiswa ekonomi yang memiliki minat pada
+pembangunan wilayah, ekonomi regional, serta pengembangan
+ekonomi masyarakat melalui UMKM dan kebijakan publik.
+</p>
+
+<p>
+Saya memiliki pengalaman dalam kegiatan pengabdian masyarakat
+melalui program KKN-PPM Universitas Gadjah Mada di Kecamatan
+Rana Mese, Kabupaten Manggarai Timur, Nusa Tenggara Timur.
+</p>
+
+<p>
+Selain itu saya juga menjalani magang di Kementerian
+Transmigrasi pada Direktorat Pengembangan Kelembagaan
+Ekonomi Transmigrasi.
+</p>
+
+</div>
+
+</section>
+
+<section id="experience">
+
+<h2>Experience</h2>
+
+<div class="card">
+
+<h3>KKN-PPM Universitas Gadjah Mada</h3>
+
+<p><b>Rana Mese, Manggarai Timur – NTT</b></p>
+
+<p>
+Mengembangkan program pemberdayaan masyarakat dengan fokus
+pada penguatan UMKM lokal melalui pelatihan sederhana yang
+aplikatif.
+</p>
+
+<p>
+Selain itu turut melaksanakan kegiatan edukasi di sekolah
+untuk membuka wawasan siswa mengenai pentingnya pendidikan
+dan perencanaan masa depan.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Internship – Ministry of Transmigration</h3>
+
+<p><b>Directorate of Economic Institutional Development</b></p>
+
+<p>
+Terlibat dalam kegiatan pengembangan kelembagaan ekonomi di
+kawasan transmigrasi melalui pengumpulan data, penyusunan
+laporan, serta pendampingan program penguatan ekonomi
+masyarakat transmigran.
+</p>
+
+</div>
+
+</section>
+
+<section id="research">
+
+<h2>Research</h2>
+
+<div class="card">
+
+<h3>Spatial Analysis of Regional Economic Inequality</h3>
+
+<p>
+Penelitian ini menggunakan pendekatan
+Geographically Weighted Panel Regression (GWPR)
+untuk menganalisis variasi spasial faktor-faktor yang
+mempengaruhi ketimpangan ekonomi antar wilayah.
+</p>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="card">
+
+<h3>UMKM Development Program</h3>
+
+<p>
+Program pelatihan pengemasan produk dan pemasaran sederhana
+bagi pelaku UMKM selama kegiatan KKN di Manggarai Timur.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Regional Economic Data Analysis</h3>
+
+<p>
+Analisis data ekonomi regional menggunakan metode statistik
+dan pendekatan spasial untuk memahami dinamika pembangunan
+wilayah.
+</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card">
+
+<p>Email : bagassetiawan@email.com</p>
+
+<p>LinkedIn : linkedin.com/in/bagassetiawan</p>
+
+<p>Location : Yogyakarta, Indonesia</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Bagas Setiawan</p>
+
+</footer>
+
+</body>
+</html>
